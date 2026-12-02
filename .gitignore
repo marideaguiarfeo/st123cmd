@@ -1,0 +1,8 @@
+*.h5
+*.fits
+*.csv
+*.zip
+*.iso
+*.eep
+.ipynb_checkpoints/
+.DS_Store
